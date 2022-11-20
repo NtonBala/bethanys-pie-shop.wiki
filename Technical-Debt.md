@@ -12,8 +12,4 @@ By it's nature the project is a Web shop. It is a responsive mobile first websit
 * Order and payment form
 * Subscription page
 
-Project is deployed to [GitHub Pages](https://pages.github.com/). The URL is https://ntonbala.github.io/bethanys-pie-shop/applepie. To run deploy just push commit into `main` branch. For more information read [docs](https://docs.github.com/en/pages).
-
-2. Set deploy to [GitHub Pages](https://pages.github.com/).
-
-
+Project is deployed to [GitHub Pages](https://pages.github.com/). Project URL: https://ntonbala.github.io/bethanys-pie-shop/applepie. To run deploy just push commit into `main` branch. For more information read the [docs](https://docs.github.com/en/pages).
