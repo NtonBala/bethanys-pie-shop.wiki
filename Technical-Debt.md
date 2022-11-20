@@ -12,4 +12,6 @@ By it's nature the project is a Web shop. It is a responsive mobile first websit
 * Order and payment form
 * Subscription page
 
+2. Set deploy to [GitHub Pages](https://pages.github.com/).
+
 
