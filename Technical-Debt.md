@@ -5,6 +5,6 @@
 
 The project relates to [Bootstrap 5: Fundamentals](https://app.pluralsight.com/library/courses/bootstrap-5-fundamentals/table-of-contents) Pluralsight course by [Gill Cleeren](https://app.pluralsight.com/profile/author/gill-cleeren). 
 
-By the nature it's a responsive Web Shop built with (Bootstrap 5)[https://getbootstrap.com/] CSS framework. It is compatable with all latest 
+By the nature it's a responsive Web Shop built with [Bootstrap 5](https://getbootstrap.com/) CSS framework. It is compatable with all latest stable releases of all major browsers (to support IE use [Bootstrap 4](https://getbootstrap.com/docs/4.6/getting-started/introduction/)).
 ```
 
