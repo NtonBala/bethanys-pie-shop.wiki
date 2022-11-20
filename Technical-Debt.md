@@ -1,5 +1,5 @@
 ## General
-1. Update README:
+1. Add project description:
 ```
 # Bethany's Pie Shop
 
