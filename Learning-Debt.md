@@ -5,3 +5,4 @@
 2. Investigate Utilities:
 * [Spacing](https://getbootstrap.com/docs/5.2/utilities/spacing/)
 * [Text](https://getbootstrap.com/docs/5.2/utilities/text/)
+* [Borders](https://getbootstrap.com/docs/5.2/utilities/borders/#sizes)
