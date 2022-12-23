@@ -9,5 +9,4 @@
 * [Display](https://getbootstrap.com/docs/5.2/utilities/display/)
 * [Flex](https://getbootstrap.com/docs/5.2/utilities/flex/)
 3. Investigate Layout:
-* [CSS Grid](https://getbootstrap.com/docs/5.2/layout/css-grid/)
 * [Breakpoints](https://getbootstrap.com/docs/5.2/layout/breakpoints/)
