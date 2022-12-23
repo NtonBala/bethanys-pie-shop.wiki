@@ -6,3 +6,5 @@
 * [Spacing](https://getbootstrap.com/docs/5.2/utilities/spacing/)
 * [Text](https://getbootstrap.com/docs/5.2/utilities/text/)
 * [Borders](https://getbootstrap.com/docs/5.2/utilities/borders/#sizes)
+3. Investigate Layout:
+* [Breakpoints](https://getbootstrap.com/docs/5.2/layout/breakpoints/)
