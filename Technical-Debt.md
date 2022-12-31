@@ -1,2 +1,2 @@
 ## General
-1. Add project description.
+1. <strike>Update project description.</strike>
