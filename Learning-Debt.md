@@ -10,3 +10,5 @@
 * [Flex](https://getbootstrap.com/docs/5.2/utilities/flex/)
 3. Investigate Layout:
 * <strike>[Breakpoints](https://getbootstrap.com/docs/5.2/layout/breakpoints/)</strike>
+4. Urgent docs:
+* [Navbar](https://getbootstrap.com/docs/5.0/components/navbar/)
