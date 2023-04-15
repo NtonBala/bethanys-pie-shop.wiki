@@ -12,6 +12,8 @@
 * <strike>[Breakpoints](https://getbootstrap.com/docs/5.2/layout/breakpoints/)</strike>
 4. Urgent docs:
 * <strike>[Containers](https://getbootstrap.com/docs/5.0/layout/containers/)</strike>
+* [Background](https://getbootstrap.com/docs/5.0/utilities/background/)
+* [Typography](https://getbootstrap.com/docs/5.0/content/typography/)
 * [Navbar](https://getbootstrap.com/docs/5.0/components/navbar/)
 * [Grid System](https://getbootstrap.com/docs/5.0/layout/grid/)
 * [Forms](https://getbootstrap.com/docs/5.0/forms/overview/)
