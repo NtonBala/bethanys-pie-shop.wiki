@@ -14,6 +14,6 @@
 * <strike>[Containers](https://getbootstrap.com/docs/5.0/layout/containers/)</strike>
 * [Background](https://getbootstrap.com/docs/5.0/utilities/background/)
 * [Typography](https://getbootstrap.com/docs/5.0/content/typography/)
-* [Navbar](https://getbootstrap.com/docs/5.0/components/navbar/)
+* <strike>[Navbar](https://getbootstrap.com/docs/5.0/components/navbar/)</strike>
 * [Grid System](https://getbootstrap.com/docs/5.0/layout/grid/)
 * [Forms](https://getbootstrap.com/docs/5.0/forms/overview/)
