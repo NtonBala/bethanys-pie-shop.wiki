@@ -17,3 +17,4 @@
 * <strike>[Navbar](https://getbootstrap.com/docs/5.0/components/navbar/)</strike>
 * [Grid System](https://getbootstrap.com/docs/5.0/layout/grid/)
 * [Forms](https://getbootstrap.com/docs/5.0/forms/overview/)
+* <strike>[Tables](https://getbootstrap.com/docs/5.3/content/tables/)</strike>
